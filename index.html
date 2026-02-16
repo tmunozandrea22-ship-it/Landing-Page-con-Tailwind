@@ -1,0 +1,277 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COOKIE LOOP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'galleta-oscuro': '#581E1A',
+          'galleta-medio': '#D8583C',
+          'galleta-fondo': '#F0AC83',
+          'galleta-claro': '#F2F2F2',
+        },
+        fontFamily: {
+          'titulo': ['"Luckiest Guy"', 'cursive'],
+          'cuerpo': ['Montserrat', 'sans-serif'],
+        },
+        animation: {
+
+          'spin-slow': 'spin 10s linear infinite',
+      
+  }
+      }
+    }
+  }
+</script>
+</head>
+<body class="bg-galleta-fondo font-cuerpo text-galleta-oscuro">
+
+    <nav class="bg-galleta-claro/50 backdrop-blur-md sticky top-0 z-50 p-4 shadow-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <span class="font-titulo text-3xl text-galleta-oscuro tracking-wider">Cookie Loop</span>
+            <div class="hidden md:flex space-x-6 font-bold">
+		<a href="#inicio" class="hover:text-galleta-medio">Inicio</a>
+                <a href="#beneficios" class="hover:text-galleta-medio">¿Quiénes Somos?</a>
+                <a href="#individuales" class="hover:text-galleta-medio">Nuestras Galletas</a>
+		<a href="#hacer pedido" class="hover:text-galleta-medio">Hacer Pedido</a>
+		<a href="#contacto" class="hover:text-galleta-medio">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="py-16 md:py-24 container mx-auto px-6 flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+            <h1 class="font-titulo text-6xl md:text-8xl mb-6 leading-tight">¡Felicidad en cada vuelta!</h1>
+            <p class="text-xl mb-8 opacity-90">Descubre la magia de nuestras galletas de espiral. Contamos con el chocolate más puro y gran variedad.</p>
+            <a href="#hacer pedido" class="bg-galleta-medio text-galleta-claro px-10 py-4 rounded-2xl font-titulo text-2xl shadow-lg hover:shadow-galleta-medio/40 transition-all">COMPRAR</a>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+            <div class="w-64 h-64 md:w-96 md:h-96 bg-galleta-claro rounded-full border-8 border-galleta-medio flex items-center justify-center shadow-2xl animate-spin-slow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shell-icon lucide-shell">
+		    <path d="M14 11a2 2 0 1 1-4 0 4 4 0 0 1 8 0 6 6 0 0 1-12 0 8 8 0 0 1 16 0 10 10 0 1 1-20 0 11.93 11.93 0 0 1 2.42-7.22 2 2 0 1 1 3.16 2.44"/>
+		</svg>
+            </div>
+        </div>
+    </header>
+
+<section id="beneficios" class="py-20 bg-white">
+    <div class="container mx-auto px-6 max-w-4xl text-center">
+        <h2 class="font-titulo text-5xl mb-8 text-galleta-medio">Nuestra Historia</h2>
+        
+        <div class="space-y-6 text-lg leading-relaxed text-galleta-oscuro/80">
+            <p>
+                En <span class="font-bold text-galleta-oscuro">Cookie Loop</span>, creemos que la vida no es una línea recta, ¡sino un delicioso espiral de sabores! Todo comenzó en una pequeña cocina familiar, donde buscábamos la galleta perfecta que combinara la suavidad de la vainilla con la intensidad del chocolate.
+            </p>
+            <p>
+                Nuestros espirales no son solo dibujos; son capas de amor horneadas lentamente para que cada mordisco sea una experiencia única. Usamos ingredientes reales, chocolate de origen y mucha magia para que cada "loop" te robe una sonrisa.
+            </p>
+        </div>
+
+        <div class="mt-10 flex justify-center space-x-4 text-4xl">
+            <span class="animate-bounce">
+                <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shell-icon lucide-shell">
+		    <path d="M14 11a2 2 0 1 1-4 0 4 4 0 0 1 8 0 6 6 0 0 1-12 0 8 8 0 0 1 16 0 10 10 0 1 1-20 0 11.93 11.93 0 0 1 2.42-7.22 2 2 0 1 1 3.16 2.44"/>
+		</svg></span>
+        </div>
+    </div>
+</section>
+
+    <section id="individuales" class="py-20 bg-galleta-oscuro/5">
+        <div class="container mx-auto px-6">
+            <h2 class="font-titulo text-5xl text-center mb-16">Espirales individuales</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                
+                <div class="bg-galleta-claro p-6 rounded-3xl shadow-xl hover:-translate-y-2 transition-transform border-b-8 border-galleta-medio">
+                    <div class="bg-white rounded-2xl h-40 mb-4 flex items-center justify-center text-5xl">
+          		<img src="images/clasica.jpg"
+ 
+         		alt="Galleta Espiral"
+ 
+        		class="w-full h-full object-cover rounded-3xl shadow-md"> </div>
+                    <h3 class="font-titulo text-xl mb-2 uppercase">Clasic Loop</h3>
+                    <p class="text-sm opacity-80 mb-4">La clásica combinación de chocolate y vainilla.</p>
+                    <span class="font-titulo text-galleta-medio text-2xl">$2.50</span>
+                </div>
+
+                <div class="bg-galleta-claro p-6 rounded-3xl shadow-xl hover:-translate-y-2 transition-transform border-b-8 border-galleta-medio">
+                    <div class="bg-white rounded-2xl h-40 mb-4 flex items-center justify-center text-5xl">
+          		<img src="images/chococaramelo.jpg"
+ 
+         		alt="Galleta Espiral"
+ 
+        		class="w-full h-full object-cover rounded-3xl shadow-md"> 
+</div>
+                    <h3 class="font-titulo text-xl mb-2 uppercase">Tiple tentación</h3>
+                    <p class="text-sm opacity-80 mb-4">Remolino de chocolate, vainilla y caramelo.</p>
+                    <span class="font-titulo text-galleta-medio text-2xl">$3.00</span>
+                </div>
+
+                <div class="bg-galleta-claro p-6 rounded-3xl shadow-xl hover:-translate-y-2 transition-transform border-b-8 border-galleta-medio">
+                    <div class="bg-white rounded-2xl h-40 mb-4 flex items-center justify-center text-5xl">
+          		<img src="images/cocomani.jpg"
+ 
+         		alt="Galleta Espiral"
+ 
+        		class="w-full h-full object-cover rounded-3xl shadow-md"> 
+</div>
+                    <h3 class="font-titulo text-xl mb-2 uppercase">Tropical Twist</h3>
+                    <p class="text-sm opacity-80 mb-4">Deliciosa galleta cubierta de coco y maní con caramelo.</p>
+                    <span class="font-titulo text-galleta-medio text-2xl">$3.25</span>
+                </div>
+
+                <div class="bg-galleta-claro p-6 rounded-3xl shadow-xl hover:-translate-y-2 transition-transform border-b-8 border-galleta-medio">
+                    <div class="bg-white rounded-2xl h-40 mb-4 flex items-center justify-center text-5xl">
+          		<img src="images/tricolor.jpg"
+ 
+         		alt="Galleta Espiral"
+ 
+        		class="w-full h-full object-cover rounded-3xl shadow-md"> 
+</div>
+                    <h3 class="font-titulo text-xl mb-2 uppercase">Crazy Loop</h3>
+                    <p class="text-sm opacity-80 mb-4">Delicioso espiral tricolor de fresa y vainilla.</p>
+                    <span class="font-titulo text-galleta-medio text-2xl">$3.50</span>
+                </div>
+
+                <div class="bg-galleta-claro p-6 rounded-3xl shadow-xl hover:-translate-y-2 transition-transform border-b-8 border-galleta-medio">
+                    <div class="bg-white rounded-2xl h-40 mb-4 flex items-center justify-center text-5xl">
+          		<img src="images/navidad.jpg"
+ 
+         		alt="Galleta Espiral"
+ 
+        		class="w-full h-full object-cover rounded-3xl shadow-md"> 
+</div>
+                    <h3 class="font-titulo text-xl mb-2 uppercase">Season Loop</h3>
+                    <p class="text-sm opacity-80 mb-4">Espirales con temática (San Valentín, Halloween, Navidad).</p>
+                    <span class="font-titulo text-galleta-medio text-2xl">$4.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="combos" class="py-20 bg-galleta-oscuro/10">
+        <div class="container mx-auto px-6">
+            <h2 class="font-titulo text-5xl text-center mb-16">Combos "Felicidad en cada vuelta"</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                
+                <div class="bg-galleta-claro p-6 rounded-3xl shadow-xl hover:-translate-y-2 transition-transform border-b-8 border-galleta-medio">
+                    <div class="bg-white rounded-2xl h-40 mb-4 flex items-center justify-center text-5xl">
+          		<img src="images/cafe.jpg"
+ 
+         		alt="Galleta Espiral"
+ 
+        		class="w-full h-full object-cover rounded-3xl shadow-md"> 
+</div>
+                    <h3 class="font-titulo text-xl mb-2 uppercase">Combo Snack</h3>
+                    <p class="text-sm opacity-80 mb-4">1 Galleta Clásica + Café o Leche Fría.</p>
+                    <span class="font-titulo text-galleta-medio text-2xl">$4.90</span>
+                </div>
+
+                <div class="bg-galleta-claro p-6 rounded-3xl shadow-xl hover:-translate-y-2 transition-transform border-b-8 border-galleta-medio">
+                    <div class="bg-white rounded-2xl h-40 mb-4 flex items-center justify-center text-5xl">
+          		<img src="images/cappuccino.jpg"
+ 
+         		alt="Galleta Espiral"
+ 
+        		class="w-full h-full object-cover rounded-3xl shadow-md"> 
+</div>
+                    <h3 class="font-titulo text-xl mb-2 uppercase">Loop Bnox</h3>
+                    <p class="text-sm opacity-80 mb-4">4 Galletas a Elección + Cappuccino.</p>
+                    <span class="font-titulo text-galleta-medio text-2xl">$11.99</span>
+                </div>
+
+                <div class="bg-galleta-claro p-6 rounded-3xl shadow-xl hover:-translate-y-2 transition-transform border-b-8 border-galleta-medio">
+                    <div class="bg-white rounded-2xl h-40 mb-4 flex items-center justify-center text-5xl">
+          		<img src="images/cumpleanos.jpg"
+ 
+         		alt="Galleta Espiral"
+ 
+        		class="w-full h-full object-cover rounded-3xl shadow-md"> 
+</div>
+                    <h3 class="font-titulo text-xl mb-2 uppercase">Party Loop</h3>
+                    <p class="text-sm opacity-80 mb-4">12 Galletas de Cumpleaños en Caja de Regalo.</p>
+                    <span class="font-titulo text-galleta-medio text-2xl">$27.99</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="hacer pedido" class="py-20 container mx-auto px-6">
+    <div class="bg-galleta-claro rounded-[3rem] p-8 md:p-16 shadow-2xl border-4 border-galleta-oscuro max-w-4xl mx-auto">
+        <h2 class="font-titulo text-5xl text-center mb-4 text-galleta-oscuro">¡Haz tu pedido!</h2>
+        <p class="text-center mb-10 font-cuerpo opacity-80">Contamos con delivery.</p>
+
+        <form class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block font-bold mb-2 ml-2">Tu Nombre</label>
+                    <input type="text" placeholder="Nombre y apellido" required class="w-full p-4 rounded-2xl border-2 border-galleta-fondo focus:border-galleta-medio outline-none transition">
+                </div>
+                <div>
+                    <label class="block font-bold mb-2 ml-2">Correo Electrónico</label>
+                    <input type="email" placeholder="ejemplo@email.com" required class="w-full p-4 rounded-2xl border-2 border-galleta-fondo focus:border-galleta-medio outline-none transition">
+                </div>
+            </div>
+
+            <div>
+                <label class="block font-bold mb-2 ml-2">¿Cuál es tu Loop favorito?</label>
+                <select class="w-full p-4 rounded-2xl border-2 border-galleta-fondo bg-white focus:border-galleta-medio outline-none transition">
+                    <option>Seleccionar opción</option>
+                    <option>Clásica Loop</option>
+                    <option>Triple Tentación</option>
+                    <option>Tropical Twist</option>
+                    <option>Energy Loop</option>
+                    <option>Season Loop</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block font-bold mb-2 ml-2">¿Te gustaría alguno de nuestros combos?</label>
+                <select class="w-full p-4 rounded-2xl border-2 border-galleta-fondo bg-white focus:border-galleta-medio outline-none transition">
+                    <option>Seleccionar combos</option>
+                    <option>Combo Snack</option>
+                    <option>Loop Bnox</option>
+                    <option>Pasty Loop</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block font-bold mb-2 ml-2">Detalles de tu pedido</label>
+                <textarea rows="4" placeholder="¿Quieres entrega por delivery? Escribe tu dirección y número de contacto" required class="w-full p-4 rounded-2xl border-2 border-galleta-fondo focus:border-galleta-medio outline-none transition"></textarea>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="bg-galleta-oscuro text-galleta-claro px-12 py-4 rounded-full font-titulo text-2xl hover:bg-galleta-medio transition-colors shadow-lg">
+                    ENVIAR PEDIDO
+                </button>
+            </div>
+        </form>
+    </div>
+</section>
+
+    <footer id="contacto" class="bg-galleta-oscuro text-galleta-claro py-12">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-8 md:mb-0">
+                <h2 class="font-titulo text-3xl mb-2">Cookie Loop</h2>
+                <p class="opacity-60 text-sm">© 2026 - Felicidad en Cada Vuelta.</p>
+		<p class="opacity-60 text-sm">Tlfn: 0412-1234567</p>
+		<p class="opacity-60 text-sm">cookieloop26@gmail.com</p>
+		<p class="opacity-60 text-sm">Calle Comercio 123, Av. Dulce, Local A-22</p>
+            </div>
+            <div class="flex space-x-6 font-bold">
+                <a href="#" class="hover:text-galleta-fondo">Instagram</a>
+                <a href="#" class="hover:text-galleta-fondo">TikTok</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
